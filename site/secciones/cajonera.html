@@ -1,0 +1,13 @@
+<section class="seccion cajonera" aria-labelledby="cajonera-titulo">
+  <div class="envoltura">
+    <h2 id="cajonera-titulo">{{cajonera.titulo}}</h2>
+    <ul class="cajonera__mueble cajones-{{cajonera.cajones.length}}" role="list">
+      {{#cada cajonera.cajones}}<li class="cajon">
+        <span class="cajon__etiqueta">{{.nombre}}</span>
+        <span class="cajon__detalle">{{.detalle}}</span>
+        <span class="cajon__manija" aria-hidden="true"></span>
+      </li>
+      {{/cada}}
+    </ul>
+  </div>
+</section>

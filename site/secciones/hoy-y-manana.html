@@ -1,0 +1,21 @@
+<section class="seccion contraste" aria-labelledby="contraste-titulo">
+  <div class="envoltura">
+    <h2 id="contraste-titulo">{{hoy_y_manana.titulo}}</h2>
+    <div class="contraste__columnas">
+      <div class="contraste__columna contraste__columna--hoy">
+        <h3>{{hoy_y_manana.hoy_titulo}}</h3>
+        <ul>
+          {{#cada hoy_y_manana.hoy}}<li>{{.}}</li>
+          {{/cada}}
+        </ul>
+      </div>
+      <div class="contraste__columna contraste__columna--manana">
+        <h3>{{hoy_y_manana.manana_titulo}}</h3>
+        <ul>
+          {{#cada hoy_y_manana.manana}}<li>{{.}}</li>
+          {{/cada}}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

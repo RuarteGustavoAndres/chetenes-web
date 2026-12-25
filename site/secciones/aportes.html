@@ -1,0 +1,18 @@
+<section class="seccion aportes" aria-labelledby="aportes-titulo">
+  <div class="envoltura envoltura--texto">
+    <h2 id="aportes-titulo">{{aportes.titulo}}</h2>
+    <p class="bajada">{{aportes.bajada}}</p>
+    <p class="aportes__botones">
+      {{#si derivados.cafecito_url}}<a class="boton" href="{{url derivados.cafecito_url}}" rel="noopener" target="_blank">{{aportes.cafecito_boton}}<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>{{/si}}
+      {{#si derivados.mercadopago_url}}<a class="boton boton--claro" href="{{url derivados.mercadopago_url}}" rel="noopener" target="_blank">{{aportes.mercadopago_boton}}<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>{{/si}}
+    </p>
+    <p class="nota">{{aportes.externo}}</p>
+    <h3>{{aportes.gracias_titulo}}</h3>
+    <ul>
+      {{#cada aportes.gracias_items}}<li>{{.}}</li>
+      {{/cada}}
+    </ul>
+    <p class="nota">{{aportes.aclaracion}}</p>
+    <a class="enlace" href="/agradecimientos">{{aportes.agradecimientos_enlace}}</a>
+  </div>
+</section>

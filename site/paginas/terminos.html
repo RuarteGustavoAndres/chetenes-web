@@ -1,0 +1,49 @@
+<article class="seccion documento">
+  <div class="envoltura envoltura--texto">
+    {{#si paginas.aviso_borrador}}<p class="aviso-borrador">Borrador: lo tiene que revisar un abogado antes de abrir la lista de espera.</p>{{/si}}
+    <h1>{{paginas.terminos_titulo}}</h1>
+    <p class="documento__version">Versión del {{paginas.terminos_version}}</p>
+
+    <h2>1. Quiénes somos</h2>
+    <p>{{sitio.nombre}} es un proyecto de {{#si responsable.nombre}}{{responsable.nombre}}{{sino}}<span class="pendiente">[nombre del responsable: pendiente]</span>{{/si}}, CUIT {{#si responsable.cuit}}{{responsable.cuit}}{{sino}}<span class="pendiente">[pendiente]</span>{{/si}}, con domicilio en {{#si responsable.domicilio}}{{responsable.domicilio}}{{sino}}<span class="pendiente">[domicilio: pendiente]</span>{{/si}}, {{responsable.localidad}}. Contacto: {{derivados.email_enlace}}. Al usar este sitio aceptás estos términos.</p>
+
+    <h2>2. Qué es este sitio hoy</h2>
+    <p>Hoy chetenes es una página de presentación con una lista de espera. Sirve para medir si a los técnicos les interesa una red para publicar y conseguir scrap: placas donantes, chips rescatados y equipos para repuesto, con un foro de ayuda.</p>
+    <ul>
+      <li><strong>No publica avisos</strong> de compra, venta ni intercambio.</li>
+      <li><strong>No cobra</strong> a quienes se anotan.</li>
+      <li><strong>No recibe, no guarda ni retiene plata</strong> de ninguna operación entre técnicos.</li>
+      <li><strong>No interviene</strong> en acuerdos entre técnicos.</li>
+    </ul>
+    <p>Lo que la página cuenta sobre cómo podría funcionar más adelante es una idea en estudio, no una promesa ni una oferta. Si el sitio cambia, se publican términos nuevos antes.</p>
+
+    <h2>3. La lista de espera</h2>
+    <ul>
+      <li>Es gratis y para mayores de 18 años.</li>
+      <li>Anotarte no te da derechos sobre el proyecto, lugar asegurado ni precio especial.</li>
+      <li>Tus datos se tratan según la <a href="/privacidad">política de privacidad</a>.</li>
+      <li>Podés pedir la baja cuando quieras escribiendo a {{derivados.email_enlace}}.</li>
+    </ul>
+
+    <h2>4. Uso aceptable</h2>
+    <p>No está permitido mandar datos falsos o de otra persona, usar programas para llenar el formulario o sobrecargar el sitio, intentar entrar a partes que no son públicas ni usar el nombre chetenes para hacerte pasar por el proyecto.</p>
+
+    <h2>5. Aportes voluntarios</h2>
+    <p>Si la página muestra un botón de aportes, el aporte se hace en el sitio de ese servicio y se rige por sus condiciones. Es una donación: no compra nada y no da acceso anticipado, descuentos, participación en el proyecto ni ganancias.</p>
+
+    <h2>6. Enlaces a otros sitios</h2>
+    <p>La página enlaza a sitios de terceros, como STJ-Manager, Cafecito o canales de colegas. No son parte de chetenes y cada uno tiene sus propias condiciones.</p>
+
+    <h2>7. Contenido del sitio</h2>
+    <p>Los textos, el diseño y el logo de chetenes son del responsable. Las tipografías se usan bajo la licencia SIL Open Font License. Podés compartir enlaces a la página. Si creés que algo de la página infringe un derecho tuyo, seguí el procedimiento de <a href="/retiro">aviso y retiro</a>.</p>
+
+    <h2>8. Disponibilidad y responsabilidad</h2>
+    <p>El sitio está en etapa de prueba: puede tener errores, cambiar o dejar de estar disponible. Hacemos lo razonable para que funcione y para cuidar tus datos. Nada de estos términos limita los derechos que te da la Ley N° 24.240 de Defensa del Consumidor cuando corresponda.</p>
+
+    <h2>9. Cambios</h2>
+    <p>Podemos cambiar estos términos. La versión vigente es la publicada, con su fecha. Si un cambio te afecta, te avisamos al contacto que dejaste.</p>
+
+    <h2>10. Ley aplicable y reclamos</h2>
+    <p>Se aplican las leyes de la República Argentina. Consultas y reclamos: {{derivados.email_enlace}}{{#si derivados.horario}}, {{derivados.horario}}{{/si}}.</p>
+  </div>
+</article>

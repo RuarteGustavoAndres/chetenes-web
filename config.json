@@ -1,0 +1,274 @@
+{
+  "_ayuda": "Todo lo que se ve en la página sale de este archivo. Cambiá textos y enlaces acá. Para sacar una sección, borrala de la lista 'secciones'. Para agregar una, creá site/secciones/NOMBRE.html y sumá NOMBRE a la lista. Las claves que empiezan con _ son comentarios. Lo que dice COMPLETAR lo completa Tavo: mientras diga COMPLETAR no se imprime.",
+
+  "sitio": {
+    "_ayuda": "url: la dirección de la página. Al publicar, GitHub Actions pone sola la correcta (la de GitHub Pages o tu dominio propio cuando lo conectes).",
+    "nombre": "chetenes",
+    "url": "https://ruartegustavoandres.github.io/chetenes-web",
+    "titulo": "Che, tenés? Placas y chips entre técnicos, con foro de ayuda",
+    "descripcion": "Placas donantes, chips rescatados y foro de ayuda, entre técnicos de todo el país. Anotate en la lista de espera.",
+    "idioma": "es-AR",
+    "color_tema": "#123A2B"
+  },
+
+  "contacto": {
+    "_ayuda": "email: una casilla que ya exista y leas vos, porque ahí te van a pedir ver o borrar sus datos. Mientras diga COMPLETAR no se publica ningún correo, no aparece la sección Moderadores y no se puede conectar la lista de espera. whatsapp: número completo sin + ni espacios (ej. 5492364123456). Vacío = no aparece.",
+    "email": "COMPLETAR: correo de contacto",
+    "whatsapp": "",
+    "whatsapp_texto": "Hola, vengo de la página de chetenes",
+    "horario": "lunes a viernes, de 9 a 17 h"
+  },
+
+  "responsable": {
+    "_ayuda": "Datos de quien guarda la lista de espera. Los pide la Ley 25.326. Mientras digan COMPLETAR no se imprimen, y la página NO deja conectar la lista de espera (lista_espera.endpoint) hasta que estén completos. registro_aaip puede quedar vacío si todavía no tenés el número.",
+    "nombre": "COMPLETAR: tu nombre o razón social",
+    "cuit": "COMPLETAR: CUIT",
+    "domicilio": "COMPLETAR: domicilio",
+    "localidad": "Junín, provincia de Buenos Aires",
+    "registro_aaip": "",
+    "firma": "Hecho por técnicos, en Junín."
+  },
+
+  "lista_espera": {
+    "_ayuda": "endpoint: la dirección /exec de tu Apps Script (ver docs/LISTA-DE-ESPERA.md). No es una clave: es pública a propósito. Vacío = el formulario se ve pero avisa que todavía no está conectado. dias: cuánto dura la medición.",
+    "endpoint": "",
+    "dias": 21,
+    "contar_visitas": true
+  },
+
+  "secciones": [
+    "portada",
+    "ejemplo",
+    "hoy-y-manana",
+    "preregistro",
+    "como-funciona",
+    "reglas",
+    "quien",
+    "moderadores",
+    "colegas",
+    "aportes",
+    "preguntas"
+  ],
+  "_ayuda_secciones": "Secciones que existen y hoy no se muestran: 'cajonera'. 'quien' aparece solo con mostrar true, al menos un párrafo y la foto; 'colegas', si algún colega tiene url y permiso true; 'aportes', si hay un enlace válido de Cafecito o Mercado Pago.",
+
+  "portada": {
+    "pregunta": "Che, tenés",
+    "pregunta_accesible": "Che, tenés la pieza que te falta?",
+    "ejemplos": [
+      "un RT8816A",
+      "un BQ24780S",
+      "una placa Broadmoor 15P",
+      "el EC IT8987E",
+      "la pantalla de una T480"
+    ],
+    "bajada": "Placas donantes, chips rescatados y un foro de ayuda, entre técnicos de todo el país. Publicás lo que te sobra y encontrás lo que te falta.",
+    "busqueda_etiqueta": "¿Qué estás buscando?",
+    "busqueda_ejemplo": "Ej.: RT8816A o NM-B451",
+    "busqueda_boton": "Anotar mi búsqueda",
+    "busqueda_ayuda": "Todavía no hay catálogo: estamos armando la lista de espera. Anotá qué buscás y te avisamos cuando abramos.",
+    "enlace_secundario": "Cómo queremos que funcione"
+  },
+
+  "ejemplo": {
+    "_ayuda": "Muestra cómo se va a ver una publicación. La página dice que es un ejemplo. Cambialo por una placa real de tu taller: los técnicos notan un código mal puesto. 'codigo_cruce' tiene que aparecer igual en las dos fichas. foto: archivo en site/publico/ (vacío = sin foto).",
+    "titulo": "Publicás con el código. Te encuentran por el código.",
+    "bajada": "Cada pieza lleva su código de placa y los chips que le quedan. Quien busca un chip encuentra la placa que lo tiene.",
+    "aviso": "Es un ejemplo: todavía no hay publicaciones.",
+    "codigo_cruce": "BQ24780S",
+    "cruce": "Coinciden por",
+    "foto": "",
+    "foto_descripcion": "",
+    "tengo": {
+      "etiqueta": "Tengo",
+      "titulo": "Placa de Lenovo IdeaPad 330",
+      "codigo": "NM-B451",
+      "revision": "rev. 1.0",
+      "estado": "Para repuesto",
+      "campos": [
+        { "nombre": "Falla", "valor": "Sin video" },
+        { "nombre": "Origen", "valor": "Cedida por un cliente" },
+        { "nombre": "Dónde", "valor": "Junín, Buenos Aires" }
+      ],
+      "le_queda_etiqueta": "Le queda",
+      "le_queda": "CPU, EC y chip de carga BQ24780S"
+    },
+    "busco": {
+      "etiqueta": "Busco",
+      "titulo": "Chip de carga BQ24780S para una notebook que no carga",
+      "campos": [
+        { "nombre": "Me sirve", "valor": "Suelto o en una placa donante" },
+        { "nombre": "Dónde", "valor": "Córdoba" }
+      ]
+    }
+  },
+
+  "quien": {
+    "_ayuda": "Presentación en primera persona, firmada por vos: escribila con tus palabras en 'parrafos'. foto: archivo que pongas en site/publico/ (por ejemplo tavo.jpg, cuadrada, de unos 400 px). La sección aparece solo con mostrar true, al menos un párrafo y la foto.",
+    "mostrar": true,
+    "titulo": "Quién está detrás",
+    "parrafos": [],
+    "firma": "Tavo",
+    "foto": "",
+    "foto_descripcion": "Tavo en su taller"
+  },
+
+  "hoy_y_manana": {
+    "titulo": "Dejá de preguntar en diez grupos",
+    "hoy_titulo": "Hoy",
+    "hoy": [
+      "Preguntás en grupos de WhatsApp y Facebook, y esperás.",
+      "En Mercado Libre el código de la placa depende de lo que cada uno escriba en el título.",
+      "El scrap queda en una caja y nadie sabe que lo tenés."
+    ],
+    "manana_titulo": "Con chetenes",
+    "manana": [
+      "Buscás por modelo, número de placa o código del chip.",
+      "Cada pieza dice qué le queda, en qué estado está y de dónde salió.",
+      "Si te trabás con una falla, la consultás en el foro.",
+      "Tu caja de scrap se vuelve un inventario que otros pueden encontrar."
+    ]
+  },
+
+  "cajonera": {
+    "titulo": "Qué vas a encontrar",
+    "cajones": [
+      { "nombre": "Placas donantes", "detalle": "Con modelo, número de placa y qué chips le quedan." },
+      { "nombre": "Chips rescatados", "detalle": "Por código de parte, aclarando si están probados o son para repuesto." },
+      { "nombre": "Equipos para repuesto", "detalle": "Notebooks, celulares y consolas que ya no se reparan." },
+      { "nombre": "Foro", "detalle": "Diagnósticos, mediciones y consultas entre colegas." }
+    ]
+  },
+
+  "como_funciona": {
+    "titulo": "Cómo queremos que funcione",
+    "pasos": [
+      { "titulo": "Publicás tu scrap", "detalle": "Publican los técnicos verificados, con fotos propias, estado real y de dónde salió. Mirar y preguntar puede cualquiera que se registre." },
+      { "titulo": "Te encuentran por código", "detalle": "Por modelo, número de placa o chip, desde cualquier provincia." },
+      { "titulo": "Arreglan entre ustedes", "detalle": "Se escriben por mensajes adentro de la página y acuerdan precio, pago y envío. Si querés, sumás tu WhatsApp al aviso." },
+      { "titulo": "Se califican", "detalle": "Cuando los dos marcan el trato como hecho. Ayudar en el foro suma una reputación aparte." }
+    ],
+    "nota": "Hoy chetenes es solo una lista de espera: no publica avisos, no cobra, no recibe ni guarda plata y no interviene en las ventas entre técnicos."
+  },
+
+  "reglas": {
+    "titulo": "Reglas de la casa",
+    "bajada": "Las escribimos antes de abrir, para que el scrap que circule sea confiable.",
+    "items": [
+      { "titulo": "Origen declarado.", "detalle": "Cada pieza dice de dónde salió. Los celulares y sus placas van con IMEI y no pueden estar denunciados." },
+      { "titulo": "Fotos reales.", "detalle": "Sacadas por vos, de la pieza que vendés. Nada bajado de internet." },
+      { "titulo": "Estado honesto.", "detalle": "Probado, sin probar o para repuesto. Siempre aclarado." },
+      { "titulo": "Técnicos verificados.", "detalle": "Antes de publicar un aviso, comprobamos que seas técnico." },
+      { "titulo": "Respeto.", "detalle": "Se discuten fallas y mediciones, no personas." },
+      { "titulo": "Moderan técnicos.", "detalle": "Con reglas públicas, avisos antes de sancionar y derecho a apelar." }
+    ],
+    "enlace": "Leer las reglas completas"
+  },
+
+  "moderadores": {
+    "titulo": "Buscamos moderadores fundadores",
+    "bajada": "Técnicos con experiencia que quieran cuidar su rubro o su zona. Qué ofrecemos a los primeros:",
+    "_ayuda": "El botón abre un email a contacto.email: sin ese correo, la sección no aparece.",
+    "beneficios": [
+      "Insignia de moderador fundador en tu perfil.",
+      "Acceso anticipado a cada función nueva.",
+      "Voz y voto en las reglas de la comunidad.",
+      "Tu taller destacado en tu zona."
+    ],
+    "boton": "Quiero moderar",
+    "asunto": "Quiero moderar en chetenes"
+  },
+
+  "colegas": {
+    "titulo": "Colegas que comparten lo que saben",
+    "bajada": "Gente que enseña y hace herramientas para técnicos. Son enlaces externos: no forman parte de chetenes.",
+    "_ayuda": "Publicá solo a quien te dio permiso. Solo se muestran los que tienen url y \"permiso\": true. Si nadie tiene permiso, la sección no aparece. Ejemplo: { \"nombre\": \"...\", \"descripcion\": \"...\", \"url\": \"https://...\", \"permiso\": true }. Este repo es público: no anotes a nadie que no te haya dado permiso.",
+    "invitacion": "¿Enseñás, tenés un canal o hacés herramientas para técnicos? Pedí que tu enlace aparezca acá.",
+    "boton": "Quiero sumar mi enlace",
+    "asunto": "Quiero sumar mi enlace a chetenes",
+    "lista": []
+  },
+
+  "preregistro": {
+    "titulo": "Sumate a la lista de espera",
+    "bajada": "Son tres datos y no hace falta cuenta. Con lo que nos cuentes decidimos por dónde arrancar.",
+    "nombre_etiqueta": "Tu nombre o el de tu taller",
+    "ciudad_etiqueta": "Ciudad",
+    "ciudad_ejemplo": "Ej.: Junín, Buenos Aires",
+    "que_repara_etiqueta": "¿Qué reparás?",
+    "que_repara_ejemplo": "Ej.: notebooks y celulares, microsoldadura",
+    "contacto_etiqueta": "Email o WhatsApp para avisarte cuando abramos",
+    "contacto_ayuda": "Opcional. Si no lo dejás, te anotamos igual, pero no podemos escribirte.",
+    "busco_etiqueta": "¿Buscás alguna pieza ahora?",
+    "busco_ejemplo": "Ej.: un RT8816A o una placa para donar el EC",
+    "interes_stj": "Avisame también cuando salga STJ-Manager, el sistema para talleres.",
+    "aviso_datos": "Guardamos estos datos en una planilla privada de Google del responsable que figura en la política de privacidad, por hasta 12 meses. Los usamos solo para medir el interés y, si dejaste un contacto, para avisarte cuando abramos. No los vendemos. Los servidores de Google y de GitHub pueden estar fuera de Argentina. Podés pedir verlos, corregirlos o borrarlos escribiendo al email de contacto.",
+    "leyenda_aaip": "LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.",
+    "consentimiento": "Soy mayor de 18 años y acepto que guarden estos datos, también en servidores fuera de Argentina, para lo que explica la",
+    "boton": "Anotarme",
+    "exito": "Listo, quedaste anotado.",
+    "exito_detalle": "Si conocés a un colega con scrap guardado, pasale el link: cuantos más seamos, más fácil va a ser encontrar lo que falta.",
+    "error_envio": "No se pudo enviar. Probá de nuevo en un rato.",
+    "sin_conexion": "La lista de espera todavía no está conectada. Volvé en unos días."
+  },
+
+  "preguntas": {
+    "titulo": "Preguntas",
+    "lista": [
+      { "pregunta": "¿Cuánto cuesta?", "respuesta": "Anotarse es gratis. Todavía no decidimos cómo se va a sostener el sitio; si alguna vez cobramos algo, lo vamos a avisar antes." },
+      { "pregunta": "¿Cuándo abre?", "respuesta": "Cuando haya suficientes técnicos y scrap cargado para que valga la pena buscar. Los anotados se enteran primero." },
+      { "pregunta": "¿Quién va a poder publicar?", "respuesta": "Los técnicos verificados. Mirar y preguntar va a poder cualquiera que se registre." },
+      { "pregunta": "¿Cómo se paga una pieza?", "respuesta": "chetenes no cobra, no recibe ni guarda plata de nadie. Los técnicos se escriben por mensajes adentro de la página y acuerdan entre ellos el pago y el envío." },
+      { "pregunta": "¿Qué pasa si la pieza no anda?", "respuesta": "Cada aviso va a decir si la pieza está probada, sin probar o para repuesto. El reclamo es directo con quien te la vendió; chetenes puede suspender a quien publique algo distinto de lo que entrega." },
+      { "pregunta": "¿Va a haber BIOS y esquemáticos?", "respuesta": "Al principio no. Arrancamos con los avisos y el foro; la sección de archivos queda para después, con moderación." },
+      { "pregunta": "¿Por qué piden el origen de las piezas?", "respuesta": "Para que no circulen equipos robados. En la Ciudad de Buenos Aires, además, la Ley 6009 obliga a registrar el IMEI y el origen de los celulares usados y de sus partes." }
+    ]
+  },
+
+  "aportes": {
+    "_ayuda": "Sección de donaciones. Aparece SOLO si completás al menos uno de los dos enlaces. cafecito_url: tu perfil (https://cafecito.app/tu-usuario). mercadopago_url: un link de pago de Mercado Pago (https://mpago.la/... o https://link.mercadopago.com.ar/...).",
+    "cafecito_url": "",
+    "mercadopago_url": "",
+    "titulo": "Invitanos un cafecito",
+    "bajada": "chetenes todavía no cobra nada. Si querés dar una mano con el dominio mientras armamos la red, podés hacer un aporte voluntario, del monto que quieras.",
+    "cafecito_boton": "Invitar un cafecito",
+    "mercadopago_boton": "Aportar con Mercado Pago",
+    "externo": "Se abre en otra pestaña. El pago se hace en ese sitio, no en chetenes.",
+    "gracias_titulo": "Cómo te lo agradecemos",
+    "gracias_items": [
+      "Tu nombre o el de tu taller en la página de agradecimientos, si querés figurar."
+    ],
+    "aclaracion": "Es una donación: no compra nada. No da acceso anticipado, descuentos, participación en el proyecto ni ganancias. Anotarte y usar chetenes va a ser igual para todos, hayas aportado o no.",
+    "_ayuda_agradecimientos": "Nombres para la página /agradecimientos. Sumá solo a quien te dijo por escrito que quiere figurar. Ejemplo: [\"Taller Pérez (Junín)\", \"Ana G.\"]",
+    "agradecimientos": [],
+    "agradecimientos_enlace": "Ver a quienes ya aportaron",
+    "agradecimientos_vacio": "Todavía no hay nombres publicados."
+  },
+
+  "stj_manager": {
+    "_ayuda": "Bloque al costado del formulario en la PC y debajo en el celular. mostrar: false lo oculta. Con url vacía dice 'Próximamente' y el botón tilda 'Avisame cuando salga' en el formulario. Con url (https://...) lleva a ese sitio.",
+    "mostrar": true,
+    "url": "",
+    "etiqueta": "De los mismos técnicos",
+    "nombre": "STJ-Manager",
+    "titulo": "El sistema para tu taller",
+    "descripcion": "Gestión del taller y de tus placas donantes en un solo lugar.",
+    "boton": "Conocer STJ-Manager",
+    "proximamente": "Próximamente",
+    "boton_proximamente": "Avisame cuando salga"
+  },
+
+  "paginas": {
+    "_ayuda": "aviso_borrador: true muestra el cartel amarillo de 'Borrador' en las páginas legales. Pasalo a false cuando un abogado las haya revisado.",
+    "aviso_borrador": true,
+    "privacidad_titulo": "Política de privacidad",
+    "privacidad_version": "2026-12-25",
+    "terminos_titulo": "Términos y condiciones",
+    "terminos_version": "2026-12-25",
+    "reglas_titulo": "Reglas de la comunidad",
+    "aviso_legal_titulo": "Aviso legal",
+    "retiro_titulo": "Aviso y retiro de contenido",
+    "agradecimientos_titulo": "Gracias por bancar el arranque",
+    "gracias_titulo": "Quedaste anotado",
+    "no_encontrada_titulo": "Esta página no existe"
+  }
+}

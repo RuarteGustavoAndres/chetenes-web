@@ -1,0 +1,28 @@
+<section class="seccion ejemplo" aria-labelledby="ejemplo-titulo">
+  <div class="envoltura">
+    <h2 id="ejemplo-titulo">{{ejemplo.titulo}}</h2>
+    <p class="bajada">{{ejemplo.bajada}}</p>
+    <p class="ejemplo__aviso">{{ejemplo.aviso}}</p>
+    <div class="ejemplo__fichas">
+      <article class="ficha ficha--tengo" aria-labelledby="ficha-tengo">
+        <p class="ficha__etiqueta">{{ejemplo.tengo.etiqueta}}</p>
+        {{#si ejemplo.foto}}<img class="ficha__foto" src="/{{ejemplo.foto}}" alt="{{ejemplo.foto_descripcion}}" width="640" height="480" loading="lazy" decoding="async">{{/si}}
+        <h3 id="ficha-tengo" class="ficha__titulo">{{ejemplo.tengo.titulo}}</h3>
+        <p class="ficha__codigo"><span class="ficha__chip">{{ejemplo.tengo.codigo}}</span> {{ejemplo.tengo.revision}} · {{ejemplo.tengo.estado}}</p>
+        <dl class="ficha__datos">
+          {{#cada ejemplo.tengo.campos}}<div><dt>{{.nombre}}</dt><dd>{{.valor}}</dd></div>
+          {{/cada}}<div class="ficha__le-queda"><dt>{{ejemplo.tengo.le_queda_etiqueta}}</dt><dd>{{ejemplo.tengo.le_queda}}</dd></div>
+        </dl>
+      </article>
+      <p class="ejemplo__cruce"><span>{{ejemplo.cruce}}</span> <strong class="ficha__chip">{{ejemplo.codigo_cruce}}</strong></p>
+      <article class="ficha ficha--busco" aria-labelledby="ficha-busco">
+        <p class="ficha__etiqueta">{{ejemplo.busco.etiqueta}}</p>
+        <h3 id="ficha-busco" class="ficha__titulo">{{ejemplo.busco.titulo}}</h3>
+        <dl class="ficha__datos">
+          {{#cada ejemplo.busco.campos}}<div><dt>{{.nombre}}</dt><dd>{{.valor}}</dd></div>
+          {{/cada}}
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>

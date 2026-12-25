@@ -1,0 +1,17 @@
+<section class="seccion colegas" aria-labelledby="colegas-titulo">
+  <div class="envoltura">
+    <h2 id="colegas-titulo">{{colegas.titulo}}</h2>
+    <p class="bajada">{{colegas.bajada}}</p>
+    <ul class="colegas__lista" role="list">
+      {{#cada derivados.colegas_visibles}}<li class="colega">
+        <a class="colega__nombre" href="{{url .url}}" rel="noopener" target="_blank">{{.nombre}}</a>
+        <span class="colega__detalle">{{.descripcion}}</span>
+      </li>
+      {{/cada}}
+    </ul>
+    {{#si derivados.enlace_url}}<div class="colegas__invitacion">
+      <p>{{colegas.invitacion}}</p>
+      <a class="boton" href="{{url derivados.enlace_url}}">{{colegas.boton}}</a>
+    </div>{{/si}}
+  </div>
+</section>

@@ -1,0 +1,11 @@
+<article class="seccion documento">
+  <div class="envoltura envoltura--texto">
+    <h1>{{paginas.agradecimientos_titulo}}</h1>
+    {{#si aportes.agradecimientos}}<ul>
+      {{#cada aportes.agradecimientos}}<li>{{.}}</li>
+      {{/cada}}
+    </ul>{{sino}}<p>{{aportes.agradecimientos_vacio}}</p>{{/si}}
+    <p class="nota">{{aportes.aclaracion}}</p>
+    <p><a class="boton" href="/">Volver al inicio</a></p>
+  </div>
+</article>

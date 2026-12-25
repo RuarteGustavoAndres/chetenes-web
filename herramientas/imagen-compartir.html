@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- De acá sale site/publico/og.jpg (1200 x 630), la imagen que se ve al compartir el enlace.
+     Para rehacerla: abrí este archivo en el navegador con la ventana en 1200 x 630 y sacá una captura. -->
+<html lang="es-AR">
+<meta charset="utf-8">
+<title>Imagen para compartir</title>
+<style>
+  @font-face { font-family: Titulo; src: url("../site/publico/fuentes/big-shoulders.woff2"); font-weight: 100 900; }
+  @font-face { font-family: Texto; src: url("../site/publico/fuentes/atkinson-next.woff2"); font-weight: 200 800; }
+  @font-face { font-family: Codigo; src: url("../site/publico/fuentes/atkinson-mono.woff2"); font-weight: 200 800; }
+  body { margin: 0; }
+  svg { display: block; background: #123A2B; }
+  .pistas { fill: none; stroke: #235541; stroke-width: 14; }
+  .pads { fill: #CFAE57; }
+  .marco { fill: none; stroke: #EEF2EA; stroke-width: 4; }
+</style>
+<svg width="1200" height="630" viewBox="0 0 1200 630">
+  <g class="pistas">
+    <path d="M1200 96H945l-60 60H690M1200 177H1020l-42 42H810l-45 45H555M915 279h90l75 75h120M1200 450H905l-55 55"/>
+    <circle cx="555" cy="264" r="9"/><circle cx="915" cy="279" r="9"/><circle cx="846" cy="509" r="9"/>
+  </g>
+  <text x="84" y="214" font-family="Titulo" font-weight="800" font-size="171" fill="#EEF2EA">Che, tenés</text>
+  <g transform="translate(88 252) scale(.96)">
+    <g class="marco"><path d="M14 26V14h12M74 14h12v12M86 74v12H74M26 86H14V74"/></g>
+    <circle cx="5" cy="5" r="3.4" fill="#EEF2EA"/>
+    <g class="pads">
+      <path d="M27.5 0h5v14h-5zM38.5 0h5v14h-5zM49.5 0h5v14h-5zM60.5 0h5v14h-5zM71.5 0h5v14h-5zM27.5 86h5v14h-5zM38.5 86h5v14h-5zM49.5 86h5v14h-5zM60.5 86h5v14h-5zM71.5 86h5v14h-5z"/>
+      <path d="M0 27.5h14v5H0zM0 38.5h14v5H0zM0 49.5h14v5H0zM0 60.5h14v5H0zM0 71.5h14v5H0zM86 27.5h14v5H86zM86 38.5h14v5H86zM86 49.5h14v5H86zM86 60.5h14v5H86zM86 71.5h14v5H86z"/>
+      <rect x="28" y="28" width="44" height="44" rx="3"/>
+    </g>
+    <g fill="#123A2B"><circle cx="40" cy="40" r="2.6"/><circle cx="50" cy="40" r="2.6"/><circle cx="60" cy="40" r="2.6"/><circle cx="40" cy="50" r="2.6"/><circle cx="50" cy="50" r="2.6"/><circle cx="60" cy="50" r="2.6"/><circle cx="40" cy="60" r="2.6"/><circle cx="50" cy="60" r="2.6"/><circle cx="60" cy="60" r="2.6"/></g>
+  </g>
+  <text x="214" y="317" font-family="Codigo" font-weight="600" font-size="68" fill="#EEF2EA">un RT8816A?</text>
+  <text x="84" y="555" font-family="Texto" font-weight="400" font-size="32" fill="#C3D0C6">Placas y chips entre técnicos, con foro de ayuda</text>
+  <text x="1116" y="560" text-anchor="end" font-family="Titulo" font-weight="800" font-size="54" fill="#EEF2EA">chetenes</text>
+</svg>
+</html>

@@ -1,0 +1,11 @@
+<section class="seccion reglas-resumen" aria-labelledby="reglas-titulo">
+  <div class="envoltura">
+    <h2 id="reglas-titulo">{{reglas.titulo}}</h2>
+    <p class="bajada">{{reglas.bajada}}</p>
+    <ul class="reglas-resumen__lista" role="list">
+      {{#cada reglas.items}}<li><strong>{{.titulo}}</strong> {{.detalle}}</li>
+      {{/cada}}
+    </ul>
+    <a class="enlace" href="/reglas">{{reglas.enlace}}</a>
+  </div>
+</section>
