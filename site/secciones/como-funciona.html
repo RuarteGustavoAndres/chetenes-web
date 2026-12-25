@@ -1,0 +1,14 @@
+<section id="como-funciona" class="seccion pasos-seccion" aria-labelledby="pasos-titulo">
+  <div class="envoltura">
+    <h2 id="pasos-titulo">{{como_funciona.titulo}}</h2>
+    <ol class="pasos" role="list">
+      {{#cada como_funciona.pasos}}<li class="paso">
+        <span class="paso__pad" aria-hidden="true">{{@n}}</span>
+        <h3 class="paso__titulo">{{.titulo}}</h3>
+        <p class="paso__detalle">{{.detalle}}</p>
+      </li>
+      {{/cada}}
+    </ol>
+    {{#si como_funciona.nota}}<p class="nota">{{como_funciona.nota}}</p>{{/si}}
+  </div>
+</section>

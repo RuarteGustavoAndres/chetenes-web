@@ -1,0 +1,11 @@
+<section class="seccion quien" aria-labelledby="quien-titulo">
+  <div class="envoltura quien__fila">
+    <img class="quien__foto" src="/{{quien.foto}}" alt="{{quien.foto_descripcion}}" width="400" height="400" loading="lazy" decoding="async">
+    <div>
+      <h2 id="quien-titulo">{{quien.titulo}}</h2>
+      {{#cada quien.parrafos}}<p>{{.}}</p>
+      {{/cada}}
+      <p class="quien__firma">{{quien.firma}}</p>
+    </div>
+  </div>
+</section>

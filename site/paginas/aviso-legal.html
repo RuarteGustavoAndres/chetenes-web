@@ -1,0 +1,15 @@
+<article class="seccion documento">
+  <div class="envoltura envoltura--texto">
+    {{#si paginas.aviso_borrador}}<p class="aviso-borrador">Borrador: lo tiene que revisar un abogado antes de abrir la lista de espera.</p>{{/si}}
+    <h1>{{paginas.aviso_legal_titulo}}</h1>
+    <h2>Quién está a cargo</h2>
+    <p>{{sitio.nombre}} es un proyecto de {{#si responsable.nombre}}{{responsable.nombre}}{{sino}}<span class="pendiente">[nombre del responsable: pendiente]</span>{{/si}}, CUIT {{#si responsable.cuit}}{{responsable.cuit}}{{sino}}<span class="pendiente">[pendiente]</span>{{/si}}, con domicilio en {{#si responsable.domicilio}}{{responsable.domicilio}}{{sino}}<span class="pendiente">[domicilio: pendiente]</span>{{/si}}, {{responsable.localidad}}, Argentina.</p>
+    <h2>Contacto</h2>
+    <p>Email: {{derivados.email_enlace}}{{#si derivados.horario}}. Respondemos consultas y reclamos {{derivados.horario}}{{/si}}.</p>
+    {{#si derivados.whatsapp_url}}<p>WhatsApp: <a href="{{url derivados.whatsapp_url}}">escribinos</a>.</p>{{/si}}
+    <h2>Qué es este sitio</h2>
+    <p>Una página de presentación con una lista de espera. No vende productos, no cobra ni intermedia en pagos. Las condiciones están en los <a href="/terminos">términos y condiciones</a> y el uso de datos en la <a href="/privacidad">política de privacidad</a>.</p>
+    <h2>Dónde se aloja</h2>
+    <p>La página está alojada en GitHub Pages (GitHub, Inc., Estados Unidos). La lista de espera se guarda en Google (Google LLC, Estados Unidos).</p>
+  </div>
+</article>

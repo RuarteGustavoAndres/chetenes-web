@@ -1,0 +1,12 @@
+<section class="seccion preguntas" aria-labelledby="preguntas-titulo">
+  <div class="envoltura envoltura--texto">
+    <h2 id="preguntas-titulo">{{preguntas.titulo}}</h2>
+    <div class="preguntas__lista">
+      {{#cada preguntas.lista}}<details class="pregunta">
+        <summary>{{.pregunta}}</summary>
+        <p>{{.respuesta}}</p>
+      </details>
+      {{/cada}}
+    </div>
+  </div>
+</section>

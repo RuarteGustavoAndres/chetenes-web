@@ -1,0 +1,15 @@
+<section class="seccion moderadores" aria-labelledby="moderadores-titulo">
+  <div class="envoltura moderadores__fila">
+    <div>
+      <h2 id="moderadores-titulo">{{moderadores.titulo}}</h2>
+      <p class="bajada">{{moderadores.bajada}}</p>
+    </div>
+    <div>
+      <ul class="moderadores__lista" role="list">
+        {{#cada moderadores.beneficios}}<li>{{.}}</li>
+        {{/cada}}
+      </ul>
+      <a class="boton" href="{{url derivados.moderar_url}}">{{moderadores.boton}}</a>
+    </div>
+  </div>
+</section>

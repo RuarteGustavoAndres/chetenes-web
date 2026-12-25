@@ -1,0 +1,70 @@
+<section id="sumate" class="seccion registro" aria-labelledby="registro-titulo">
+  <div class="envoltura registro__fila">
+    <div class="registro__principal">
+      <h2 id="registro-titulo">{{preregistro.titulo}}</h2>
+      <p class="bajada">{{preregistro.bajada}}</p>
+      <form class="formulario" method="post" action="{{derivados.formulario_action}}" data-preregistro{{#si derivados.endpoint}} data-conectado{{/si}} novalidate>
+        <div class="campo">
+          <label for="f-nombre">{{preregistro.nombre_etiqueta}}</label>
+          <input id="f-nombre" name="nombre" type="text" required maxlength="80" autocomplete="name" aria-describedby="e-nombre">
+          <p class="campo__error" id="e-nombre" hidden></p>
+        </div>
+
+        <div class="fila-2">
+          <div class="campo">
+            <label for="f-ciudad">{{preregistro.ciudad_etiqueta}}</label>
+            <input id="f-ciudad" name="ciudad" type="text" required maxlength="80" autocomplete="address-level2" placeholder="{{preregistro.ciudad_ejemplo}}" aria-describedby="e-ciudad">
+            <p class="campo__error" id="e-ciudad" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="f-que_repara">{{preregistro.que_repara_etiqueta}}</label>
+            <input id="f-que_repara" name="que_repara" type="text" required maxlength="300" placeholder="{{preregistro.que_repara_ejemplo}}" aria-describedby="e-que_repara">
+            <p class="campo__error" id="e-que_repara" hidden></p>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="f-contacto">{{preregistro.contacto_etiqueta}} <span class="opcional">(opcional)</span></label>
+          <input id="f-contacto" name="contacto" type="text" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="a-contacto e-contacto">
+          <p class="campo__ayuda" id="a-contacto">{{preregistro.contacto_ayuda}}</p>
+          <p class="campo__error" id="e-contacto" hidden></p>
+        </div>
+
+        <div class="campo">
+          <label for="f-busco">{{preregistro.busco_etiqueta}} <span class="opcional">(opcional)</span></label>
+          <input id="f-busco" name="busco" type="text" maxlength="200" placeholder="{{preregistro.busco_ejemplo}}">
+        </div>
+
+        {{#si stj_manager.mostrar}}<label class="opcion opcion--suelta"><input id="f-interes_stj" type="checkbox" name="interes_stj" value="si"><span>{{preregistro.interes_stj}}</span></label>{{/si}}
+
+        <div class="aviso-datos">
+          <p>{{preregistro.aviso_datos}} <a href="/privacidad">Leer la política de privacidad</a>.</p>
+          <p class="aviso-datos__leyenda">{{preregistro.leyenda_aaip}}</p>
+        </div>
+
+        <div class="campo">
+          <label class="opcion opcion--suelta"><input id="f-acepto" type="checkbox" name="acepto" value="si" required aria-describedby="e-acepto"><span>{{preregistro.consentimiento}} <a href="/privacidad">política de privacidad</a>.</span></label>
+          <p class="campo__error" id="e-acepto" hidden></p>
+        </div>
+
+        <div class="trampa" aria-hidden="true">
+          <label for="f-sitio">Dejá este campo vacío</label>
+          <input id="f-sitio" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="hidden" name="segundos" value="" data-segundos>
+        <input type="hidden" name="origen" value="" data-origen>
+        <input type="hidden" name="version_privacidad" value="{{paginas.privacidad_version}}">
+
+        <button class="boton boton--grande" type="submit">{{preregistro.boton}}</button>
+        <p class="formulario__estado" role="status" aria-live="polite" data-estado data-exito="{{preregistro.exito}}" data-exito-detalle="{{preregistro.exito_detalle}}" data-error="{{preregistro.error_envio}}" data-sin-conexion="{{preregistro.sin_conexion}}">{{#si derivados.endpoint}}{{sino}}{{preregistro.sin_conexion}}{{/si}}</p>
+      </form>
+    </div>
+    {{#si stj_manager.mostrar}}<aside class="stj" aria-labelledby="stj-titulo">
+      <p class="stj__etiqueta">{{stj_manager.etiqueta}}</p>
+      <p class="stj__nombre">{{stj_manager.nombre}}{{#si derivados.stj_proximamente}} <span class="stj__pronto">{{stj_manager.proximamente}}</span>{{/si}}</p>
+      <h3 id="stj-titulo" class="stj__titulo">{{stj_manager.titulo}}</h3>
+      <p class="stj__detalle">{{stj_manager.descripcion}}</p>
+      {{#si stj_manager.url}}<a class="boton boton--claro" href="{{url stj_manager.url}}" rel="noopener" target="_blank">{{stj_manager.boton}}<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>{{sino}}<a class="boton boton--claro" href="#f-interes_stj" data-avisame-stj>{{stj_manager.boton_proximamente}}</a>{{/si}}
+    </aside>{{/si}}
+  </div>
+</section>
